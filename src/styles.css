@@ -4,7 +4,7 @@
             min-height: 100vh;
         }
         .hero-bg {
-            background: linear-gradient(rgba(139, 69, 19, 0.3), rgba(139, 69, 19, 0.3)), url('resources/hero-pets.jpg');
+            background: linear-gradient(rgba(139, 69, 19, 0.3), rgba(139, 69, 19, 0.3)), url('/resources/hero-pets.jpg');
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
